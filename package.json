@@ -1,0 +1,19 @@
+{
+  "name": "csai353-quiz",
+  "version": "1.0.0",
+  "description": "CSAI-353 Generative AI — Interactive Exam with Teacher Dashboard",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "serve": "npx serve dist",
+    "deploy": "gh-pages -d dist"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "typescript": "^5.4.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.108.1"
+  }
+}
